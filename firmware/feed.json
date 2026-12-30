@@ -1,0 +1,20 @@
+{
+  "releases": [
+    {
+      "target": "heltec-v3-companion",
+      "version": "1.19.0-a3d.7",
+      "build": 9,
+      "size": 1726000,
+      "sha256": "fa7af2793797ea506b7b93f60ff7c2057eddec1d999810079c5feb747b9b79eb",
+      "sig": "14a5f69d481d61d4a9fc597f59498c70f7b5972f0c4776e272478222f1f56cddf63f858d5427a3e639ef415d178de5c73b8bbc01deef716f17dcacf6aa95680d",
+      "notes": "MeshCore v1.19.0 for A3D Meshy.",
+      "file": "heltec-v3-companion-9.bin",
+      "base": {
+        "size": 65536,
+        "sha256": "caa9ab6a20a082d24b3b101f9907f95b57913dd7a9d13195f2907e75a44b43ba",
+        "sig": "33731e23bba2a9d2aaef99a7acaed5544ebdec0f6b6097413d8d3578e650e940a010df2caa2c5bde6fc6ca3f35555905ecead2f60e79807d8ab233f963b5b507",
+        "file": "heltec-v3-companion-9-base.bin"
+      }
+    }
+  ]
+}
