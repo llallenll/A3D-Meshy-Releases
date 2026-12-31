@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A3D Meshy privacy policy</title>
+<style>:root{color-scheme:light dark}body{font:17px/1.6 system-ui,sans-serif;max-width:42rem;margin:0 auto;padding:3rem 1.25rem}h1{line-height:1.2}h2{font-size:1.2rem;margin-top:2rem}</style></head>
+<body><h1>A3D Meshy privacy policy</h1><p>For the A3D Meshy app on iPhone and Android. Last changed 31 December 2026.</p>
+<h2>In short</h2>
+<p>A3D Meshy has no account, no ads and no tracking. Its maker receives no messages and no usage data. The one thing the app can send is what fills in the shared coverage map, which the app tells you about first and which you can turn off. What the app knows otherwise stays on your phone, on your radio and, if you have one, on your own panel.</p>
+<h2>What stays on your phone</h2>
+<p>Your messages, contacts, the nodes your radio hears, up to seven days of radio packets, saved maps, the radios and panels you used, and the people you blocked. Your sign-in to a panel is kept in the phone's secure storage. Your phone's own backup may include some of this, depending on how you set it up.</p>
+<h2>What your radio sends</h2>
+<p>Messages you write go to your radio, which sends them over the air through other people's radios to whoever they are meant for. Anyone on a public channel can read what is written there. Your radio also announces its name and public key, and its position if it has one and sharing is on. Radio messages cannot be called back.</p>
+<h2>Bluetooth and WiFi</h2>
+<p>Bluetooth is used to find and talk to your radio. The WiFi, and the addresses Twingate opens if you use it, are searched only for your own panel. While the app is closed it keeps the connection to your radio, unless you turn that off under Settings. Your lock screen then shows the connection and who wrote, not what they wrote. Neither is used to work out where you are.</p>
+<h2>Location</h2>
+<p>The app asks for it when you first open it. If you allow it, a radio connected over Bluetooth is put where your phone is, and sends that place with its adverts, so anyone on the mesh can see it. The app also uses it to start a line-of-sight test from where you are. It is read only while the app is on the screen, or while you are wardriving. Where you are is not sent to the maker, apart from the squares described next, unless you turn sharing off. You can turn it off under Settings, Location, or in your phone's settings. Without it, everything else works.</p>
+<h2>Wardriving and the coverage map</h2>
+<p>Wardriving is off until you start it. It then follows where your phone is, also with the screen off, until you stop it or it stops by itself, and your phone shows that it is running. In the modes that write to a channel, your radio sends the message you set, with your place in it unless you turn that off, and anyone on that channel can read it. The app remembers on your phone which squares of the map, about 220 m wide, the mesh reached. Once you were told about sharing, it also notes the square you are in while the app is open and your radio, on Bluetooth, hears a repeater. Unless you turn sharing off, it sends to the maker's database, hosted by Supabase: the square, whether something was heard there and how well, and the start of the public key of the repeater. It also passes on what repeaters announce about themselves over the air: their public key, name and position. It never does that for people's own radios. The database adds the day. It gets no name, no radio, no route and no time, and everyone who uses A3D Meshy can see these squares and repeaters. What nobody confirms fades from the map after 30 days and is deleted after 60. To stop abuse it counts how much comes from one internet address a day, using a scrambled code that changes every day, and keeps neither the address nor any link to the squares. You can stop sharing at any time on the Coverage page or under Settings, Wardriving.</p>
+<h2>Maps and land heights</h2>
+<p>To draw a map, the app asks OpenFreeMap for the area on the screen. For a line-of-sight test and the coverage map it asks Amazon Web Services, which hosts the public Terrain Tiles, for the heights of that area. As with any website, they see your internet address and which area was asked for. The coverage map itself comes from the maker's database, which is asked for the area on the screen. Nothing about your radio or messages is included. The same goes for the small map under a message with coordinates, which you can turn off under Settings, Chats. Maps you saved work without the internet.</p>
+<h2>Your panel</h2>
+<p>If you connect to an A3D Meshy panel, the app exchanges messages and radio data with it. The panel runs on its owner's computer, and its owner decides who may use it and what it keeps.</p>
+<h2>Backups and reports</h2>
+<p>If you make a backup, the app writes your settings, messages and nicknames to a file and puts it where you choose. It is not encrypted, and it goes nowhere else. If you report a message, your mail app opens with the report in it. It is sent only if you send it, and it is used only to look into that report.</p>
+<h2>Deleting your data</h2>
+<p>You can delete single messages and whole conversations. Removing a radio from the first screen deletes everything the app kept from it. Deleting the app deletes the rest. Squares you shared carry nothing that says they are yours, so they cannot be found and deleted one by one. Data on a panel is deleted in the panel.</p>
+<h2>Children</h2>
+<p>The app is not made for children, and its maker does not knowingly receive anything about them.</p>
+<h2>Changes and questions</h2>
+<p>If this policy changes, the new one is shown here with its date. Questions: trymanf4@gmail.com</p>
+</body></html>
